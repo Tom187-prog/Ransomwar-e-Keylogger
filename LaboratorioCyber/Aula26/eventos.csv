@@ -1,0 +1,11 @@
+﻿horario,tipo,usuario,origem,processo,detalhe
+08:00,login_failure,aluno,192.0.2.10,nenhum,falha de autenticacao
+08:01,login_failure,aluno,192.0.2.10,nenhum,falha de autenticacao
+08:02,login_failure,aluno,192.0.2.10,nenhum,falha de autenticacao
+08:03,login_failure,aluno,192.0.2.10,nenhum,falha de autenticacao
+08:04,login_failure,aluno,192.0.2.10,nenhum,falha de autenticacao
+08:05,login_success,aluno,192.0.2.10,nenhum,login realizado
+08:06,process_start,aluno,192.0.2.10,programa_desconhecido.exe,processo iniciado
+08:07,network_connection,aluno,192.0.2.10,programa_desconhecido.exe,conexao observada
+08:08,file_encrypted,aluno,192.0.2.10,programa_desconhecido.exe,documento.txt.enc identificado
+08:10,login_failure,professor,192.0.2.20,nenhum,falha de autenticacao

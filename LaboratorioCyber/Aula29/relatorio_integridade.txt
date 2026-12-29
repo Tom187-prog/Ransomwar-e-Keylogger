@@ -1,0 +1,5 @@
+RELATORIO DE INTEGRIDADE - AULA 29
+
+ALTERADO: documento.txt
+NOVO: novo_arquivo.txt
+REMOVIDO: relatorio.txt

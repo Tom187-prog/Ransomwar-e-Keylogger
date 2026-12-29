@@ -1,0 +1,28 @@
+﻿RELATORIO DE MONITORAMENTO DE REDE
+AULA 20
+
+Sistema: Windows 11
+
+1. Conexoes TCP estabelecidas:
+Consulta executada.
+
+2. Processos associados:
+Consulta executada.
+
+3. Portas em escuta:
+Nenhuma encontrada na consulta realizada.
+
+4. Servico Winmgmt:
+Running.
+
+5. Erros:
+Nenhum erro reproduzido na verificacao final.
+
+6. Conclusao:
+A coleta foi realizada com sucesso.
+Os resultados nao permitem concluir, isoladamente,
+que o computador esteja livre de ameacas.
+
+7. Recomendacao:
+Continuar o monitoramento e investigar conexoes
+desconhecidas com base em evidencias adicionais.

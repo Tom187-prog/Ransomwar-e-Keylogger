@@ -1,0 +1,88 @@
+﻿
+
+LocalAddress  : 2804:7f4:c01d:7cb:c8aa:6bc6:85cd:3ac7
+LocalPort     : 65236
+RemoteAddress : 2a06:98c1:3101::6812:202f
+RemotePort    : 443
+State         : Established
+OwningProcess : 16136
+
+LocalAddress  : 2804:7f4:c01d:7cb:c8aa:6bc6:85cd:3ac7
+LocalPort     : 65235
+RemoteAddress : 2a06:98c1:3101::6812:202f
+RemotePort    : 443
+State         : Established
+OwningProcess : 16136
+
+LocalAddress  : 2804:7f4:c01d:7cb:c8aa:6bc6:85cd:3ac7
+LocalPort     : 63957
+RemoteAddress : 2603:1030:210:f::
+RemotePort    : 443
+State         : Established
+OwningProcess : 16236
+
+LocalAddress  : 2804:7f4:c01d:7cb:c8aa:6bc6:85cd:3ac7
+LocalPort     : 63897
+RemoteAddress : 2606:4700:4403::ac40:94eb
+RemotePort    : 443
+State         : Established
+OwningProcess : 10528
+
+LocalAddress  : 2804:7f4:c01d:7cb:c8aa:6bc6:85cd:3ac7
+LocalPort     : 62570
+RemoteAddress : 2606:4700:4403::ac40:94eb
+RemotePort    : 443
+State         : Established
+OwningProcess : 10528
+
+LocalAddress  : 2804:7f4:c01d:7cb:c8aa:6bc6:85cd:3ac7
+LocalPort     : 60170
+RemoteAddress : 2a06:98c1:3101::6812:202f
+RemotePort    : 443
+State         : Established
+OwningProcess : 10528
+
+LocalAddress  : 2804:7f4:c01d:7cb:c8aa:6bc6:85cd:3ac7
+LocalPort     : 55425
+RemoteAddress : 2606:4700:4402::6812:25e4
+RemotePort    : 443
+State         : Established
+OwningProcess : 10528
+
+LocalAddress  : 2804:7f4:c01d:7cb:c8aa:6bc6:85cd:3ac7
+LocalPort     : 55287
+RemoteAddress : 2600:1901:0:47fc::
+RemotePort    : 443
+State         : Established
+OwningProcess : 10528
+
+LocalAddress  : 2804:7f4:c01d:7cb:c8aa:6bc6:85cd:3ac7
+LocalPort     : 53091
+RemoteAddress : 2606:4700:4403::ac40:94eb
+RemotePort    : 443
+State         : Established
+OwningProcess : 10528
+
+LocalAddress  : 2804:7f4:c01d:7cb:c8aa:6bc6:85cd:3ac7
+LocalPort     : 51926
+RemoteAddress : 2a06:98c1:3101::6812:202f
+RemotePort    : 443
+State         : Established
+OwningProcess : 13396
+
+LocalAddress  : 192.168.15.6
+LocalPort     : 63513
+RemoteAddress : 35.237.15.178
+RemotePort    : 443
+State         : Established
+OwningProcess : 13620
+
+LocalAddress  : 192.168.15.6
+LocalPort     : 50061
+RemoteAddress : 172.172.255.218
+RemotePort    : 443
+State         : Established
+OwningProcess : 3516
+
+
+

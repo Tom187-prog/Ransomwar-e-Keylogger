@@ -1,0 +1,10 @@
+﻿RELATORIO DE INVESTIGACAO DE REDE - AULA 28
+
+1. Consulta de conexoes TCP: executada.
+2. Conexoes Established: identificadas.
+3. Processos associados: identificados.
+4. PID dos processos: identificados.
+5. Processos desconhecidos: nenhum identificado na verificacao.
+6. Analise: conexoes estabelecidas foram observadas e associadas a processos.
+7. Conclusao: nao ha evidencias suficientes para confirmar invasao.
+8. Recomendacao: continuar monitorando processos e conexoes de rede.

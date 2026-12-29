@@ -1,0 +1,32 @@
+RELATORIO FINAL - INVESTIGACAO FORENSE
+
+1. Objetivo:
+Investigar atividades suspeitas em um computador Windows 11.
+
+2. Evidencias encontradas:
+Programa desconhecido, conexao externa observada
+e arquivo com extensao ENC.
+
+3. Linha do tempo:
+08:00 - Usuario iniciou sessao.
+08:05 - Programa desconhecido apareceu.
+08:08 - Processo iniciou execucao.
+08:12 - Conexao externa observada.
+08:15 - Arquivo ENC identificado.
+08:20 - Defender realizou verificacao.
+
+4. Indicadores suspeitos:
+Programa desconhecido, conexao externa e arquivo ENC.
+
+5. Hipoteses:
+Possivel atividade maliciosa e possivel criptografia.
+
+6. Limitacoes da investigacao:
+As evidencias nao comprovam uma infeccao.
+
+7. Conclusao:
+Incidente suspeito, ainda sem confirmacao.
+
+8. Recomendacoes:
+Preservar evidencias, investigar o processo,
+verificar conexoes e realizar analise com ferramentas defensivas.

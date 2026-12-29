@@ -1,0 +1,24 @@
+﻿RELATORIO DE INVESTIGACAO DE AUTENTICACAO
+AULA 21
+
+1. Evento 4624:
+Logons bem-sucedidos encontrados: 100.
+
+2. Evento 4625:
+Tentativas malsucedidas encontradas: 1.
+
+3. Tipos de logon:
+Tipo 5 - Autenticacao de servico.
+
+4. Analise:
+Os registros mostram atividades de autenticacao.
+Uma tentativa malsucedida isolada nao comprova
+ataque de forca bruta.
+
+5. Conclusao:
+Nao existem evidencias suficientes para confirmar
+um ataque ou comprometimento.
+
+6. Recomendacao:
+Continuar monitorando os eventos de autenticacao
+e investigar sequencias anormais.

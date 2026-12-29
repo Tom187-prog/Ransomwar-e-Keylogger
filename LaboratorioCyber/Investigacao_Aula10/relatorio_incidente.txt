@@ -1,0 +1,37 @@
+﻿RELATORIO DE INCIDENTE - AULA 11
+
+1. OBJETIVO
+Investigar atividades potencialmente suspeitas em um computador Windows 11.
+
+2. EVIDENCIAS
+- Programa desconhecido na inicializacao.
+- Processo suspeito registrado.
+- Conexao externa observada.
+- Verificacao do Microsoft Defender.
+
+3. LINHA DO TEMPO
+09:10 - Usuario iniciou sessao.
+09:12 - Programa desconhecido apareceu na inicializacao.
+09:13 - Processo suspeito registrado.
+09:15 - Conexao externa observada.
+09:18 - Microsoft Defender realizou verificacao.
+09:20 - Arquivo de teste identificado.
+
+4. ANALISE
+Os registros apresentam comportamentos que merecem investigacao.
+Nao existe comprovacao suficiente de infeccao.
+
+5. RISCOS
+- Possivel persistencia.
+- Possivel comunicacao externa desconhecida.
+
+6. RECOMENDACOES
+- Identificar o programa desconhecido.
+- Verificar a origem do processo.
+- Investigar o destino da conexao.
+- Executar verificacao com Microsoft Defender.
+- Preservar os registros originais.
+
+7. CONCLUSAO
+Caso suspeito, ainda inconclusivo.
+Sao necessarias evidencias adicionais.

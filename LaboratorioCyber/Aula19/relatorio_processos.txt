@@ -1,0 +1,32 @@
+﻿RELATORIO DE ANALISE DE PROCESSOS
+
+Sistema: Windows 11
+
+1. Listagem de processos:
+Executada com sucesso.
+
+2. Consulta de caminhos:
+Executada com sucesso.
+
+3. Processos fora dos caminhos filtrados:
+Nenhum encontrado.
+
+4. Caminhos vazios:
+Foram observados.
+
+5. Assinaturas digitais:
+Assinaturas encontradas.
+
+6. Status Valid:
+Encontrado.
+
+7. Status NotSigned:
+Nao encontrado nos arquivos consultados.
+
+8. Conclusao:
+A consulta nao identificou indicadores suficientes
+para confirmar atividade maliciosa.
+
+9. Recomendacao:
+Continuar monitoramento e investigar processos
+que apresentem comportamento incomum.

@@ -1,0 +1,16 @@
+RELATORIO DE SEGURANCA - SOC
+Gerado em: 2026-12-25 17:25:19.818715
+
+Total de falhas: 6
+Total de sucessos: 2
+
+ANALISE DE TENTATIVAS:
+Usuario: aluno | Origem: 192.0.2.10 | Falhas: 5
+Usuario: professor | Origem: 192.0.2.20 | Falhas: 1
+
+ALERTAS IDENTIFICADOS:
+ALERTA: possivel atividade automatizada para aluno, origem 192.0.2.10
+
+CONCLUSAO:
+Alertas indicam padroes suspeitos,
+mas nao comprovam invasao.

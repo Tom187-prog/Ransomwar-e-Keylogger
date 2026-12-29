@@ -1,0 +1,18 @@
+﻿RELATORIO DE INTEGRIDADE DIGITAL
+
+Arquivo original: documento_original.txt
+Arquivo analisado: documento_copia.txt
+
+SHA-256 original:
+08C27A31A9A3205EFA9D1BD8709A6F69D3950D7BEA25EC05E0D9B24D6856EF4C
+
+SHA-256 copia:
+1ED36EC26BFBDC3E9F904064781F4C3CAAD42F7B06364111FAC2D19CA4298721
+
+Resultado:
+ALTERACAO DETECTADA
+
+Conclusao:
+Os arquivos apresentam hashes diferentes.
+O conteudo da copia foi modificado durante o teste.
+O original permaneceu preservado.

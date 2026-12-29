@@ -1,0 +1,6 @@
+﻿08:00 - Usuario iniciou sessao
+08:05 - Programa desconhecido apareceu
+08:08 - Processo iniciou execucao
+08:12 - Conexao externa observada
+08:15 - Arquivo ENC identificado
+08:20 - Microsoft Defender realizou verificacao

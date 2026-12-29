@@ -1,0 +1,7 @@
+﻿08:00 usuario=aluno resultado=falha origem=192.0.2.10
+08:00 usuario=aluno resultado=falha origem=192.0.2.10
+08:01 usuario=aluno resultado=falha origem=192.0.2.10
+08:01 usuario=aluno resultado=falha origem=192.0.2.10
+08:02 usuario=aluno resultado=falha origem=192.0.2.10
+08:05 usuario=aluno resultado=sucesso origem=192.0.2.10
+08:15 usuario=administrador resultado=falha origem=192.0.2.20

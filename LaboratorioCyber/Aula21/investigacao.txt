@@ -1,0 +1,11 @@
+﻿AULA 21 - INVESTIGACAO DE AUTENTICACAO
+
+Evento 4624:
+Logon bem-sucedido.
+
+Evento 4625:
+Tentativa de logon malsucedida.
+
+Objetivo:
+Identificar registros de autenticacao
+e avaliar possiveis atividades suspeitas.
